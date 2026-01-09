@@ -1,17 +1,17 @@
 <!-- Rhino energy 🦏 -->
 <div align="center">
-  <h1>Hi, I'm tkmy401 🦏</h1>
+  <h1>Hi, I'm Cecilies 🦏</h1>
   <p><em>Charging through code like a rhinoceros — steady, strong, focused.</em></p>
 
   <!-- Followers / Following / Stars -->
   <p>
-    <a href="https://github.com/tkmy401?tab=followers">
-      <img alt="Followers" src="https://img.shields.io/github/followers/tkmy401?label=Followers&logo=github&style=for-the-badge" />
+    <a href="https://github.com/unicecilies?tab=followers">
+      <img alt="Followers" src="https://img.shields.io/github/followers/unicecilies?label=Followers&logo=github&style=for-the-badge" />
     </a>
-    <a href="https://github.com/tkmy401?tab=following">
+    <a href="https://github.com/unicecilies?tab=following">
       <img alt="Following" src="https://img.shields.io/badge/Following-dynamic?logo=github&style=for-the-badge&label=Following&color=blue" />
     </a>
-    <img alt="Profile views" src="https://komarev.com/ghpvc/?username=tkmy401&style=for-the-badge" />
+    <img alt="Profile views" src="https://komarev.com/ghpvc/?username=unicecilies&style=for-the-badge" />
   </p>
 </div>
 
@@ -27,7 +27,7 @@
   - **Data / Scripting / AI**: Python  
   - **Databases / ORMs**: Prisma, Drizzle, Postgres  
 - 💬 Ask me about projects and how to build them.  
-- 📫 Reach me: **@tkmy401** on GitHub.  
+- 📫 Reach me: **@unicecilies** on GitHub.  
 
 ---
 
@@ -36,20 +36,20 @@
 
 <!-- Overall stats -->
 <a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height="165" alt="tkmy401's GitHub Stats"
-       src="https://github-readme-stats.vercel.app/api?username=tkmy401&show_icons=true&hide_border=true&theme=tokyonight" />
+  <img height="165" alt="unicecilies's GitHub Stats"
+       src="https://github-readme-stats.vercel.app/api?username=unicecilies&show_icons=true&hide_border=true&theme=tokyonight" />
 </a>
 
 <!-- Top languages -->
 <a href="https://github.com/anuraghazra/github-readme-stats">
   <img height="165" alt="Top Languages"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=tkmy401&layout=compact&hide_border=true&theme=tokyonight" />
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=unicecilies&layout=compact&hide_border=true&theme=tokyonight" />
 </a>
 
 <!-- Streak -->
 <a href="https://git.io/streak-stats">
   <img height="165" alt="GitHub Streak"
-       src="https://streak-stats.demolab.com?user=tkmy401&theme=tokyonight&hide_border=true" />
+       src="https://streak-stats.demolab.com?user=unicecilies&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
@@ -58,14 +58,14 @@
 
 ### 🧭 Featured Projects
 <!-- Replace repo names as you like -->
-- 🦏 **Logistic-AI** — <a href="https://github.com/tkmy401/logistics-managment">tkmy401/logistics-managment</a>  
-- 🤖 **Email-Automation-With-AI** — <a href="https://github.com/tkmy401/email-automation-with-ai">tkmy401/email-automation-with-ai</a>  
-- ⚙️ **Lending Contracts** — <a href="https://github.com/tkmy401/lending-smart-contract">lending-smart-contract</a>
+- 🦏 **Logistic-AI** — <a href="https://github.com/unicecilies/logistics-managment">unicecilies/logistics-managment</a>  
+- 🤖 **Email-Automation-With-AI** — <a href="https://github.com/unicecilies/email-automation-with-ai">unicecilies/email-automation-with-ai</a>  
+- ⚙️ **Lending Contracts** — <a href="https://github.com/unicecilies/lending-smart-contract">lending-smart-contract</a>
 
 ---
 
 ### 🤝 Let’s connect
-- Follow me on GitHub: <a href="https://github.com/tkmy401">github.com/tkmy401</a>  
+- Follow me on GitHub: <a href="https://github.com/unicecilies">github.com/unicecilies</a>  
 - Star a repo you like — it helps surface my work!
 
 ---
